@@ -1,0 +1,17 @@
+// Add this to your ~/.config/waybar/config.jsonc file
+// In the modules section, add "custom/reminders" to modules-right or modules-center:
+//
+// "modules-right": [
+//     "custom/reminders",
+//     ... other modules ...
+// ],
+//
+// Then add this configuration block:
+
+"custom/reminders": {
+    "exec": "$HOME/.config/waybar-reminders/waybar-reminder-module.sh",
+    "interval": 60,
+    "return-type": "json",
+    "format": "{}",
+    "on-click": "xdg-open $HOME/.config/waybar-reminders/reminders.json"
+}

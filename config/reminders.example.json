@@ -1,0 +1,35 @@
+{
+  "reminders": [
+    {
+      "time": "14:30",
+      "message": "Team standup meeting",
+      "repeat": "weekdays"
+    },
+    {
+      "time": "12:00",
+      "message": "Lunch break",
+      "repeat": "daily"
+    },
+    {
+      "date": "2025-01-20",
+      "time": "10:00",
+      "message": "Doctor appointment",
+      "repeat": "none"
+    },
+    {
+      "time": "23:24",
+      "message": "Review pull requests",
+      "repeat": "weekdays"
+    },
+    {
+      "time": "09:00",
+      "message": "Check emails and plan the day",
+      "repeat": "weekdays"
+    },
+    {
+      "time": "23:26",
+      "message": "Test notification",
+      "repeat": "daily"
+    }
+  ]
+}

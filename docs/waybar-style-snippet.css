@@ -1,0 +1,15 @@
+/* Add this to your ~/.config/waybar/style.css file */
+
+#custom-reminders {
+    padding: 0 10px;
+    margin: 0 5px;
+}
+
+#custom-reminders.no-reminders {
+    color: #888888;
+}
+
+#custom-reminders.has-reminders {
+    color: #ff9800;
+    font-weight: bold;
+}
