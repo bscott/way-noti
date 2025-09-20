@@ -15,6 +15,10 @@ A lightweight reminder and notification system for Waybar in Hyprland/Sway windo
 - 🚀 **Lightweight**: Simple Python daemon with minimal dependencies
 - 📝 **JSON Configuration**: Easy to edit reminder configuration
 
+## Example
+
+![way-noti notification example](way-noti.png)
+
 ## Prerequisites
 
 - Python 3.6+
